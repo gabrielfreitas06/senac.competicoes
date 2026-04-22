@@ -1,0 +1,2 @@
+# senac.competicoes
+Competições Senac
